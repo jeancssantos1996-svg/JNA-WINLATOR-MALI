@@ -1,0 +1,192 @@
+[
+  {
+    "filename": "PanVK-FristOneRR-V.3.7.0.zip",
+    "platform": "MT6789",
+    "sha256": "6e9129a3b9db5204c315df2ba5836fb88dea063686a0d11426de992e9e2409c5",
+    "url": "https://github.com/FristOneRR/FristOneRR-Panvk-Driver/releases/download/v3.7.0/PanVK-FristOneRR-V.3.7.0.zip",
+    "status": "release",
+    "source": "https://github.com/FristOneRR/FristOneRR-Panvk-Driver/releases/tag/v3.7.0",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "MIT"
+  },
+  {
+    "filename": "PanVK-FristOneRR-V.3.6.0.zip",
+    "platform": "MT6789",
+    "sha256": "b963d57e09aa53a5a43c2608c7df2c85566bcb6b21fcffcba941bda173ab1665",
+    "url": "https://github.com/FristOneRR/FristOneRR-Panvk-Driver/releases/download/v3.6.0/PanVK-FristOneRR-V.3.6.0.zip",
+    "status": "release",
+    "source": "https://github.com/FristOneRR/FristOneRR-Panvk-Driver/releases/tag/v3.6.0",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "MIT"
+  },
+  {
+    "filename": "PanVK-FristOneRR-V.3.5.zip",
+    "platform": "MT6789",
+    "sha256": "84e78164ee4171cc3e08836d9dcc9ab1cc6897af817b3a4a8e64962eddc05b77",
+    "url": "https://github.com/FristOneRR/FristOneRR-Panvk-Driver/releases/download/v3.5/PanVK-FristOneRR-V.3.5.zip",
+    "status": "release",
+    "source": "https://github.com/FristOneRR/FristOneRR-Panvk-Driver/releases/tag/v3.5",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "MIT"
+  },
+  {
+    "filename": "FourFectVK-G57-v0.1.0-test9.zip",
+    "platform": "MT6789",
+    "sha256": "492816fb6872c1ce6916017d9c2793c8bfcc67d71cb23926b2813ad40dd81755",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-v0.1.0-test9/FourFectVK-G57-v0.1.0-test9.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-v0.1.0-test9",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  },
+  {
+    "filename": "FourFectVK-G57-v0.1.0-test1.zip",
+    "platform": "MT6789",
+    "sha256": "4d57f2acfaa8f6e33dd77b824bbcdf85d172e33f589500a5b6788c54e5348659",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-v0.1.0-tests/FourFectVK-G57-v0.1.0-test1.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-v0.1.0-tests",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  },
+  {
+    "filename": "FourFectVK-G57-v0.1.0-test2.zip",
+    "platform": "MT6789",
+    "sha256": "ec4313ca14f9f33aa651bb2d148a60ac6aa55fd1e74bd6584d50f2d1987c23b6",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-v0.1.0-tests/FourFectVK-G57-v0.1.0-test2.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-v0.1.0-tests",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  },
+  {
+    "filename": "FourFectVK-G57-v0.1.0-test3.zip",
+    "platform": "MT6789",
+    "sha256": "b1c56c68b1c79638e6a91c21c027ab190f4646eb7a6dd7e8a9c69eb172f4aa36",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-v0.1.0-tests/FourFectVK-G57-v0.1.0-test3.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-v0.1.0-tests",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  },
+  {
+    "filename": "FourFectVK-G57-v0.1.0-test4.zip",
+    "platform": "MT6789",
+    "sha256": "0363c4e21dc06d28d26c2c066ead80a3b7423a586155444fd2b7e7a7f6441e31",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-v0.1.0-tests/FourFectVK-G57-v0.1.0-test4.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-v0.1.0-tests",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  },
+  {
+    "filename": "FourFectVK-G57-v0.1.0-test5.zip",
+    "platform": "MT6789",
+    "sha256": "c342fef950412bd64773d7aa0100a14edb5713e4dae14df2c0d8791e97a047b5",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-v0.1.0-tests/FourFectVK-G57-v0.1.0-test5.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-v0.1.0-tests",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  },
+  {
+    "filename": "FourFectVK-G57-v0.1.0-test6.zip",
+    "platform": "MT6789",
+    "sha256": "551e164f91f51e7ad26ee4a75d44f306760517ad95ac1f9f73a84890a2ea48e2",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-v0.1.0-tests/FourFectVK-G57-v0.1.0-test6.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-v0.1.0-tests",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  },
+  {
+    "filename": "FourFectVK-G57-v0.1.0-test7.zip",
+    "platform": "MT6789",
+    "sha256": "c93f0b3a98d24eddcb4b8ba1e89fcabd9ea448d287c0879515acaf9be8e77b40",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-v0.1.0-tests/FourFectVK-G57-v0.1.0-test7.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-v0.1.0-tests",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  },
+  {
+    "filename": "FourFectVK-G57-v0.1.0-test8.zip",
+    "platform": "MT6789",
+    "sha256": "bf1a131e23434c6cf43bfe933a46a49f7ea0744eec1870abc2f29a4c68281233",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-v0.1.0-tests/FourFectVK-G57-v0.1.0-test8.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-v0.1.0-tests",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  },
+  {
+    "filename": "FourFectVK-G57-v0.0.9-alpha.zip",
+    "platform": "MT6789",
+    "sha256": "eb0e7b42415a5b8566e0b950e59a3e82f6666ff5740ccff9823d1d2ea814a789",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-v0.0.9-alpha/FourFectVK-G57-v0.0.9-alpha.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-v0.0.9-alpha",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  },
+  {
+    "filename": "FourFectVK-G57-v0.0.8-alpha.zip",
+    "platform": "MT6789",
+    "sha256": "e8d2eef8d0daa13d999e4936ff94eb3fc7b5743ae6678a8b8701078fc7097984",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-v0.0.8-alpha/FourFectVK-G57-v0.0.8-alpha.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-v0.0.8-alpha",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  },
+  {
+    "filename": "FourFectVK-G57-v0.0.10-alpha.zip",
+    "platform": "MT6789",
+    "sha256": "27c05e389bcbc8a88b756db8d72b31572df963a5f56a5f0350d67804453554b2",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-v0.0.10-alpha/FourFectVK-G57-v0.0.10-alpha.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-v0.0.10-alpha",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  },
+  {
+    "filename": "FourFectVK-G57-v0.0.7-alpha.zip",
+    "platform": "MT6789",
+    "sha256": "5f589f316f9dcc42acb5bd6f148e67e71e5b96022a2f906320aff52136f1f93b",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-v0.0.7-alpha/FourFectVK-G57-v0.0.7-alpha.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-v0.0.7-alpha",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  },
+  {
+    "filename": "FourFectVK-G57-v0.0.6-alpha.zip",
+    "platform": "MT6789",
+    "sha256": "6a58aff95043da3596293e902542ba12cd2ea4aefbaf473cf6f0b70dbf355f96",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-v0.0.6-alpha/FourFectVK-G57-v0.0.6-alpha.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-v0.0.6-alpha",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  },
+  {
+    "filename": "FourFectVK-G57-alpha5.zip",
+    "platform": "MT6789",
+    "sha256": "184a77db3dde38ecb4f9cc0024775a9fc0e3229da7e1adc78e9a5ffa769d3f55",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-alpha5/FourFectVK-G57-alpha5.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-alpha5",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  },
+  {
+    "filename": "FourFectVK-G57-alpha4.zip",
+    "platform": "MT6789",
+    "sha256": "0a5cc9640aca1b37405b5bd465f49a69ff663ca47871d69b8c1e05983bfa4778",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-alpha4/FourFectVK-G57-alpha4.zip",
+    "status": "experimental",
+    "source": "https://github.com/Noysz/panvk-g99-jm/releases/tag/fourfectvk-g57-alpha4",
+    "license_status": "notices reviewed; retain original archive",
+    "license": "Mesa MIT; libdrm MIT; libc++ NCSA; zlib; retain upstream notices"
+  }
+]
