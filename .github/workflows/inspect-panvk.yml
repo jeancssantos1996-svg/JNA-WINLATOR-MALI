@@ -1,0 +1,19 @@
+name: Inspect PanVK G57 archives
+on:
+  workflow_dispatch:
+  push:
+    branches: [jna-panvk]
+    paths:
+      - 'tools/*panvk*'
+      - '.github/workflows/inspect-panvk.yml'
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/fetch_panvk.py
