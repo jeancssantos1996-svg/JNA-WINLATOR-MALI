@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "PanVK-FristOneRR-V.3.7.0.zip",
+    "platform": "MT6789",
+    "sha256": "6e9129a3b9db5204c315df2ba5836fb88dea063686a0d11426de992e9e2409c5",
+    "url": "https://github.com/FristOneRR/FristOneRR-Panvk-Driver/releases/download/v3.7.0/PanVK-FristOneRR-V.3.7.0.zip",
+    "license_reported": "MIT; archive notices pending inspection",
+    "wrapper": "FristOneRR 3.1.0",
+    "status": "candidate"
+  },
+  {
+    "filename": "FourFectVK-G57-v0.1.0-test9.zip",
+    "platform": "MT6789",
+    "sha256": "492816fb6872c1ce6916017d9c2793c8bfcc67d71cb23926b2813ad40dd81755",
+    "url": "https://github.com/Noysz/panvk-g99-jm/releases/download/fourfectvk-g57-v0.1.0-test9/FourFectVK-G57-v0.1.0-test9.zip",
+    "status": "experimental; license inspection pending"
+  }
+]
