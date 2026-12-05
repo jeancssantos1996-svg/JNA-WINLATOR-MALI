@@ -111,7 +111,9 @@ public final class PanvkReleaseManager {
 
     public static List<ReleaseAsset> fetchReleases() throws IOException {
         ArrayList<ReleaseAsset> releases = new ArrayList<>();
+        IOException lastFailure = null;
         for (Repository repository : REPOSITORIES) {
+            try {
             for (int page = 1; ; page++) {
                 String endpoint = "https://api.github.com/repos/" + repository.owner + "/"
                         + repository.name + "/releases?per_page=" + RELEASES_PER_PAGE
@@ -150,7 +152,12 @@ public final class PanvkReleaseManager {
                 }
                 if (releaseArray.length() < RELEASES_PER_PAGE) break;
             }
+            } catch (IOException e) {
+                lastFailure = e;
+                android.util.Log.w("PanvkReleaseManager", "Skipping unavailable repository " + repository.owner + "/" + repository.name, e);
+            }
         }
+        if (releases.isEmpty() && lastFailure != null) throw lastFailure;
         Collections.sort(releases, (left, right) -> {
             int dateOrder = right.publishedAt.compareTo(left.publishedAt);
             if (dateOrder != 0) return dateOrder;
