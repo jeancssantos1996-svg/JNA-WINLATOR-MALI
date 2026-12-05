@@ -175,6 +175,12 @@ public class AdrenotoolsManager {
     }
 
     public String installDriver(InputStream input) {
+        synchronized (AdrenotoolsManager.class) {
+            return installDriverLocked(input);
+        }
+    }
+
+    private String installDriverLocked(InputStream input) {
         if (input == null) return "";
         File tmpDir = new File(adrenotoolsContentDir, "tmp");
         FileUtils.delete(tmpDir);
