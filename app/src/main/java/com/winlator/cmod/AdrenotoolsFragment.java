@@ -75,7 +75,11 @@ public class AdrenotoolsFragment extends Fragment {
             });
         });
         btDownloadPanVK = layout.findViewById(R.id.BTDownloadPanVK);
-        btDownloadPanVK.setOnClickListener(v -> fetchPanvkReleases());
+        btDownloadPanVK.setOnClickListener(v -> new AlertDialog.Builder(requireContext())
+                .setTitle("PanVK")
+                .setItems(new String[]{"Drivers integrados (offline)", "Catálogo online"}, (d, which) -> {
+                    if (which == 0) showBundledDrivers(); else fetchPanvkReleases();
+                }).show());
         return layout;
     }
     
@@ -96,6 +100,45 @@ public class AdrenotoolsFragment extends Fragment {
                 ((DriversAdapter)recyclerView.getAdapter()).addItem(driver);
         }
      }       
+
+    private void showBundledDrivers() {
+        String[] archives = adrenotoolsManager.listBundledDrivers();
+        if (archives.length == 0) {
+            ContentDialog.alert(requireContext(), "Nenhum driver integrado nesta compilação.", null);
+            return;
+        }
+        new AlertDialog.Builder(requireContext())
+                .setTitle("PanVK offline")
+                .setItems(archives, (dialog, position) -> ContentDialog.confirm(requireContext(),
+                        "Instalar " + archives[position] + "? A compatibilidade depende da GPU e do kernel.",
+                        () -> importBundledDriver(archives[position])))
+                .setNegativeButton(R.string.cancel, null).show();
+    }
+
+    private void importBundledDriver(String archive) {
+        btDownloadPanVK.setEnabled(false);
+        ProgressDialog progress = new ProgressDialog(requireContext());
+        progress.setMessage("Instalando driver PanVK...");
+        progress.setCancelable(false);
+        progress.show();
+        panvkProgressDialog = progress;
+        panvkExecutor.execute(() -> {
+            String driver = adrenotoolsManager.installBundledDriver(archive);
+            mainHandler.post(() -> {
+                if (progress.isShowing()) progress.dismiss();
+                if (panvkProgressDialog == progress) panvkProgressDialog = null;
+                if (!isAdded() || getView() == null) return;
+                btDownloadPanVK.setEnabled(true);
+                if (driver.isEmpty()) {
+                    ContentDialog.alert(requireContext(), "Falha na instalação ou driver já instalado.", null);
+                } else {
+                    recyclerView.setAdapter(new DriversAdapter(adrenotoolsManager.enumarateInstalledDrivers()));
+                    updateEmptyState();
+                    ContentDialog.alert(requireContext(), "Driver instalado: " + driver, null);
+                }
+            });
+        });
+    }
 
     private void fetchPanvkReleases() {
         if (getContext() == null || btDownloadPanVK == null) return;
