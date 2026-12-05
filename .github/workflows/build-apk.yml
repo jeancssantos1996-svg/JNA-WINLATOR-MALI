@@ -1,6 +1,9 @@
 name: Build Winlator Mali APK
 
 on:
+  push:
+    branches: [jna-panvk]
+    paths: ['.github/workflows/build-apk.yml', 'tools/panvk-approved.json']
   workflow_dispatch:
     inputs:
       flavor:
@@ -55,13 +58,19 @@ jobs:
           "cmake;3.22.1"
           "ndk;29.0.14206865"
 
+      - name: Fetch and bundle 19 PanVK drivers
+        run: |
+          python3 tools/fetch_panvk.py
+          python3 tools/bundle_panvk.py tools/panvk-approved.json build/panvk-candidates
+          test "$(find app/src/main/assets/panvk_drivers -name '*.zip' | wc -l)" -eq 19
+
       - name: Make Gradlew Executable
         run: chmod +x ./gradlew
 
       - name: Build APK(s)
         run: |
-          FLAVOR="${{ github.event.inputs.flavor }}"
-          BUILD_TYPE="${{ github.event.inputs.build_type }}"
+          FLAVOR="${{ github.event.inputs.flavor || 'standard' }}"
+          BUILD_TYPE="${{ github.event.inputs.build_type || 'debug' }}"
           
           # Capitalize build type for gradle task name (debug -> Debug, release -> Release)
           CAP_TYPE="$(echo ${BUILD_TYPE:0:1} | tr '[:lower:]' '[:upper:]')${BUILD_TYPE:1}"
@@ -76,10 +85,23 @@ jobs:
             ./gradlew :app:${TASK_NAME} --no-daemon --stacktrace
           fi
 
+      - name: Verify bundled drivers inside APK
+        run: |
+          python3 - <<'PY'
+          import pathlib, zipfile, json
+          expected = { 'assets/panvk_drivers/' + e['filename'] for e in json.loads(pathlib.Path('tools/panvk-approved.json').read_text()) }
+          apks = list(pathlib.Path('app/build/outputs/apk').rglob('*.apk'))
+          assert apks, 'No APK'
+          for apk in apks:
+              with zipfile.ZipFile(apk) as z:
+                  assert expected <= set(z.namelist()), f'Missing drivers in {apk}'
+                  print(apk, 'contains all', len(expected), 'drivers')
+          PY
+
       - name: Upload Built APK Artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: winlator-mali-${{ github.event.inputs.flavor }}-${{ github.event.inputs.build_type }}
+          name: winlator-mali-${{ github.event.inputs.flavor || 'standard' }}-${{ github.event.inputs.build_type || 'debug' }}
           path: app/build/outputs/apk/**/*.apk
           if-no-files-found: error
           retention-days: 14
