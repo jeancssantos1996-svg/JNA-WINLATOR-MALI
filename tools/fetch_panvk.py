@@ -22,5 +22,19 @@ for entry in json.loads((root / "panvk-candidates.json").read_text()):
     with zipfile.ZipFile(path) as archive:
         print(name, "verified SHA256")
         print("Archive entries:", archive.namelist())
-        print("License notices:", [n for n in archive.namelist() if any(k in n.lower() for k in ("license", "copying", "notice"))])
+        meta = json.loads(archive.read("meta.json"))
+        print("Metadata:", json.dumps(meta))
+        lib = meta["libraryName"]
+        if pathlib.Path(lib).name != lib:
+            raise ValueError("Unsafe library name")
+        with archive.open(lib) as stream:
+            header = stream.read(20)
+        if header[:6] != b"\x7fELF\x02\x01" or header[18:20] != b"\xb7\x00":
+            raise ValueError("Not ARM64: " + name)
+        print("ARM64 verified")
+        for notice in archive.namelist():
+            if any(k in notice.lower() for k in ("license", "copying", "notice", "readme")):
+                if archive.getinfo(notice).file_size > 262144:
+                    raise ValueError("Oversized notice")
+                print("Notice:", notice, archive.read(notice).decode("utf-8", errors="replace"))
 print("Candidates downloaded for inspection; approval required before bundling.")
