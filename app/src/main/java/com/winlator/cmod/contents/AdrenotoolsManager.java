@@ -163,6 +163,32 @@ public class AdrenotoolsManager {
         return hasExtracted;
     }
     
+    /** Import a driver shipped in the APK, using the same validation as external ZIPs. */
+    public String installBundledDriver(String assetName) {
+        if (assetName == null || !assetName.matches("[A-Za-z0-9][A-Za-z0-9._-]*\\.zip")) return "";
+        try (InputStream input = mContext.getAssets().open("panvk_drivers/" + assetName)) {
+            return installDriver(input);
+        } catch (IOException e) {
+            Log.e("AdrenotoolsManager", "Unable to read bundled driver", e);
+            return "";
+        }
+    }
+
+    public String[] listBundledDrivers() {
+        try {
+            String[] names = mContext.getAssets().list("panvk_drivers");
+            if (names == null) return new String[0];
+            ArrayList<String> archives = new ArrayList<>();
+            for (String name : names) {
+                if (name.matches("[A-Za-z0-9][A-Za-z0-9._-]*\\.zip")) archives.add(name);
+            }
+            java.util.Collections.sort(archives);
+            return archives.toArray(new String[0]);
+        } catch (IOException e) {
+            return new String[0];
+        }
+    }
+
     public String installDriver(Uri driverUri) {
         File tmpDir = new File(adrenotoolsContentDir, "tmp");
         try (InputStream input = mContext.getContentResolver().openInputStream(driverUri)) {
